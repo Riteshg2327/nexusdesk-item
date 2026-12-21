@@ -1,13 +1,6 @@
-# AI-Powered Autonomous SOC & Threat Detection Pipeline
+﻿# NexusDesk ITSM
 
-An automated Security Operations Center (SOC) pipeline built using **Wazuh SIEM**, **n8n Workflow Automation**, **Google Gemini AI**, and **Telegram**.
+Self-hosted Enterprise ITSM, Endpoint Monitoring, Remote Support, Active Directory (DC01), Auto-Heal, Mini-SOC Security Health, and Human-in-the-Loop AI Agent.
 
-## Architecture
-
-[Attacker] --> [Ubuntu Logs & Honeypot] --> [Wazuh SIEM] --> [n8n] --> [Gemini AI] --> [Telegram Alert]
-
-## Detection Rules (MITRE Tatt&CK)
-
-- Rule 100003: Privilege Escalation via Failed sudo (T1548.003) - Level 10
-- Rule 100004: Web Honeypot 404 Directory Probe (T1595.003) - Level 3
-- Rule 100005: Web Directory Fuzzing / Recon Flood (T1595.003) - Level 10
+## Quick Start
+1. pip install -r requirements.txt`n2. Replace YOUR_SECRET_API_TOKEN in main.py`n3. Run: python -m uvicorn main:app --host 0.0.0.0 --port 8000`n4. Open index.html in your browser

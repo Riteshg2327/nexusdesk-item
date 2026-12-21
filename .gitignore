@@ -1,14 +1,4 @@
-.env
-*.key
-*.pem
-credentials.json
-*.log
-/tmp/
-n8n-data/
-wazuh-data/
-kuma-data/
+﻿*.db
+*.zip
 __pycache__/
-*.py[cod]
-venv/
-.DS_Store
-Thumbs.db
+.env
