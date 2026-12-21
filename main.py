@@ -1,4 +1,5 @@
-﻿import sqlite3
+import os
+import sqlite3
 from datetime import datetime
 from typing import Optional
 from fastapi import FastAPI, HTTPException, Header, Depends
@@ -6,7 +7,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
 
 DB_FILE = "nexusdesk.db"
-API_TOKEN = "YOUR_SECRET_API_TOKEN"
+API_TOKEN = "Secret_@12345#"
 
 app = FastAPI(title="NexusDesk ITSM Backend")
 
