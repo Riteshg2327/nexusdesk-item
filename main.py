@@ -7,7 +7,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
 
 DB_FILE = "nexusdesk.db"
-API_TOKEN = "Secret_@12345#"
+API_TOKEN = API_TOKEN = os.environ.get("API_TOKEN")
 
 app = FastAPI(title="NexusDesk ITSM Backend")
 
